@@ -33,7 +33,6 @@ prompt = ChatPromptTemplate.from_messages([
 
 chain = prompt | llm | StrOutputParser()
 
-print("Hi, I am Albert, how can I help you today?")
 
 def chat(user_input, hist):
     print(user_input, hist)
